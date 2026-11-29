@@ -1030,13 +1030,16 @@
 - !ruby/object:MIME::Type
   content-type: audio/prs.sid
   encoding: base64
+  extensions:
+  - sid
+  - psid
   xrefs:
     person:
     - Linus_Walleij
     template:
     - audio/prs.sid
   registered: true
-  sort-priority: 16
+  sort-priority: 14
 - !ruby/object:MIME::Type
   content-type: audio/QCELP
   encoding: base64
@@ -1898,6 +1901,13 @@
   registered: false
   sort-priority: 45
 - !ruby/object:MIME::Type
+  content-type: audio/x-ape
+  encoding: base64
+  extensions:
+  - ape
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
   content-type: audio/x-caf
   encoding: base64
   extensions:
@@ -1937,6 +1947,13 @@
   use-instead: audio/matroska
   registered: false
   sort-priority: 175
+- !ruby/object:MIME::Type
+  content-type: audio/x-mfi
+  encoding: base64
+  extensions:
+  - mld
+  registered: false
+  sort-priority: 47
 - !ruby/object:MIME::Type
   content-type: audio/x-midi
   encoding: base64
@@ -2037,10 +2054,31 @@
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
+  content-type: audio/x-rex2
+  encoding: base64
+  extensions:
+  - rx2
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: audio/x-s3m
+  encoding: base64
+  extensions:
+  - s3m
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
   content-type: audio/x-sap
   encoding: base64
   extensions:
   - sap
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: audio/x-soundfont
+  encoding: base64
+  extensions:
+  - sf2
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
@@ -2050,6 +2088,13 @@
   encoding: base64
   extensions:
   - wav
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: audio/x-ym
+  encoding: base64
+  extensions:
+  - ym
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type

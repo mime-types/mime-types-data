@@ -464,6 +464,7 @@ application/prs.implied-object+json
 application/prs.implied-object+json-seq
 application/prs.implied-object+yaml
 application/prs.implied-structure
+application/prs.ktb+zip
 application/prs.mayfile
 application/prs.nprend rnd rct
 application/prs.plucker
@@ -471,6 +472,7 @@ application/prs.rdf-xml-crypt
 application/prs.sclt
 application/prs.vcfbzip2
 application/prs.xsf+xml
+application/prs.zbook
 application/pskc+xml pskcxml
 application/pvd+json
 application/qsig
@@ -614,7 +616,7 @@ application/TETRA_ISI
 application/texinfo
 application/thraud+xml tfi
 application/timestamp-query
-application/timestamp-reply
+application/timestamp-reply tsr
 application/timestamped-data tsd
 application/tlsrpt+gzip
 application/tlsrpt+json
@@ -789,7 +791,7 @@ application/vnd.airzip.filesecure.azf azf
 application/vnd.airzip.filesecure.azs azs
 application/vnd.amadeus+json
 application/vnd.amazon.ebook azw
-application/vnd.amazon.mobi8-ebook
+application/vnd.amazon.mobi8-ebook azw3
 application/vnd.americandynamics.acc acc
 application/vnd.amiga.ami ami
 application/vnd.amundsen.maze+xml
@@ -882,7 +884,10 @@ application/vnd.cmmf-encoder-configuration+json
 application/vnd.cncf.helm.chart.content.v1.tar+gzip
 application/vnd.cncf.helm.chart.provenance.v1.prov
 application/vnd.cncf.helm.config.v1+json
+application/vnd.codynamicslab.latch
+application/vnd.codynamicslab.latchdoc
 application/vnd.coffeescript
+application/vnd.colabox.fppd+json
 application/vnd.collabio.xodocuments.document
 application/vnd.collabio.xodocuments.document-template
 application/vnd.collabio.xodocuments.presentation
@@ -892,8 +897,8 @@ application/vnd.collabio.xodocuments.spreadsheet-template
 application/vnd.collection+json
 application/vnd.collection.doc+json
 application/vnd.collection.next+json
-application/vnd.comicbook+zip
-application/vnd.comicbook-rar
+application/vnd.comicbook+zip cbz
+application/vnd.comicbook-rar cbr
 application/vnd.commerce-battelle
 application/vnd.commonspace csp
 application/vnd.contact.cmsg cdbcmsg
@@ -1004,6 +1009,7 @@ application/vnd.efi.iso
 application/vnd.eln+zip
 application/vnd.emclient.accessrequest+xml
 application/vnd.emilia.authorization-evidence-challenge+json
+application/vnd.emirian.blueprint
 application/vnd.enliven nml
 application/vnd.enphase.envoy
 application/vnd.eprints.data+xml
@@ -1164,7 +1170,7 @@ application/vnd.hp-hpid hpid
 application/vnd.hp-hps hps
 application/vnd.hp-jlyt jlt
 application/vnd.hp-PCL pcl
-application/vnd.hp-PCLXL pclxl
+application/vnd.hp-PCLXL pclxl pxl
 application/vnd.hsl
 application/vnd.httphone
 application/vnd.hydrostatix.sof-data sfd-hdstx
@@ -1260,6 +1266,7 @@ application/vnd.Kinar kne knp sdf
 application/vnd.klypix+zip
 application/vnd.koan skd skm skp skt
 application/vnd.kodak-descriptor sse
+application/vnd.krypteon.krpt
 application/vnd.las
 application/vnd.las.las+json
 application/vnd.las.las+xml lasxml
@@ -1754,6 +1761,7 @@ application/vnd.SimTech-MindMapper twd twds
 application/vnd.siren+json
 application/vnd.sirtx.vmv0
 application/vnd.sketchometry
+application/vnd.sketchup.skp
 application/vnd.smaf mmf
 application/vnd.smart.notebook
 application/vnd.smart.teacher teacher
@@ -1766,6 +1774,7 @@ application/vnd.solent.sdkm+xml sdkd sdkm
 application/vnd.spotfire.dxp dxp
 application/vnd.spotfire.sfs sfs
 application/vnd.sqlite3
+application/vnd.squashfs sqsh squashfs
 application/vnd.sri
 application/vnd.sss-cod
 application/vnd.sss-dtf
@@ -1958,6 +1967,7 @@ application/wordperfectd wpd
 application/wsdl+xml wsdl
 application/wspolicy+xml wspolicy
 application/x-123 wk
+application/x-3ds-max max
 application/x-7z-compressed 7z
 application/x-abiword abw
 application/x-access mdf mda mdb mde
@@ -1965,8 +1975,13 @@ application/x-ace-compressed ace
 application/x-activemime
 application/x-adobe-indesign indd
 application/x-adobe-indesign-interchange inx
+application/x-adobe-swatch-exchange
 application/x-amf amf
 application/x-amiga-disk-format adf
+application/x-amiga-executable
+application/x-anki-package apkg colpkg
+application/x-aportisdoc
+application/x-appinventor-project aia
 application/x-apple-diskimage dmg
 application/x-appleworks cwk
 application/x-archive ar a
@@ -1976,21 +1991,31 @@ application/x-atari-floppy-disk-image
 application/x-authorware-bin aab u32 vox x32
 application/x-authorware-map aam
 application/x-authorware-seg aas
+application/x-autodesk-revit rvt rfa rte rft
 application/x-axcrypt axx
+application/x-bam
+application/x-bam-index bai
 application/x-bat bat cmd
 application/x-bcpio bcpio
 application/x-bentley-besqlite
 application/x-bentley-localization
 application/x-berkeley-db
 application/x-bibtex-text-file bib bibtex
+application/x-bigbed bigbed
+application/x-bigwig bigwig
 application/x-bittorrent torrent
 application/x-bleeper bleep
+application/x-blender blend blender
 application/x-blorb blb blorb
 application/x-bplist
 application/x-brotli br brotli
 application/x-bzip bz tbz
 application/x-bzip2 boz bz2 tbz2
+application/x-casio-fxi fxi
+application/x-casio-g1m g1m g1r g2m g2r g3m
+application/x-cb7 cb7
 application/x-cbr cb7 cba cbr cbt cbz
+application/x-cbt cbt
 application/x-cdf cda
 application/x-cdlink vcd
 application/x-cfs-compressed cfs
@@ -1998,20 +2023,26 @@ application/x-chat chat
 application/x-chess-pgn pgn
 application/x-chrome-extension crx
 application/x-chrome-package crx
+application/x-clamav-database cvd cld
+application/x-clamav-diff cdiff
 application/x-clariscad
+application/x-commodore-tape t64
 application/x-compress z Z
 application/x-compressed z Z
 application/x-conference nsc
 application/x-coredump
 application/x-corelpresentations shw
 application/x-cpio cpio
+application/x-crossword puz
 application/x-csh csh tcsh
 application/x-cu-seeme csm cu
 application/x-dbf dbf dbase dbase3
 application/x-debian-package deb udeb
+application/x-device-tree-blob dtbo itb
 application/x-dex dex
 application/x-dgc-compressed dgc
 application/x-director dcr @dir @dxr cct cst cxt dir dxr fgd swa w3d
+application/x-dmp
 application/x-doom wad
 application/x-dosexec exe
 application/x-drafting
@@ -2023,6 +2054,7 @@ application/x-dvi dvi
 application/x-dxf
 application/x-ebu-stl
 application/x-ecmascript
+application/x-elasto-mania-level
 application/x-elc elc
 application/x-elf
 application/x-endnote-refer enw enr
@@ -2034,9 +2066,15 @@ application/x-esri-spatially-enabled-db
 application/x-eva eva
 application/x-excel
 application/x-executable
+application/x-extension-fcstd fcstd
+application/x-fastcad fcw
 application/x-fat-diskimage
+application/x-fbx fbx
+application/x-fec fec
 application/x-fictionbook+xml fb2
+application/x-fictionbook3 fb3
 application/x-filemaker fp7
+application/x-finale
 application/x-font-adobe-metric afm acfm amfm
 application/x-font-bdf bdf
 application/x-font-dos
@@ -2061,10 +2099,17 @@ application/x-fossil-repository
 application/x-foxmail
 application/x-fractals
 application/x-freearc arc
+application/x-fritzing-bundle fzz
 application/x-futuresplash spl
+application/x-garmin-gdb
+application/x-gbx gbx
 application/x-gca-compressed gca
+application/x-gcov-data gcda
+application/x-gcov-notes gcno
 application/x-geopackage gpkg
+application/x-gettext-translation mo gmo
 application/x-ghostview
+application/x-git-pack
 application/x-glulx ulx
 application/x-gnucash gnucash
 application/x-gnumeric gnumeric
@@ -2073,6 +2118,7 @@ application/x-grib grb grb1 grb2
 application/x-gtar gtar tgz tbz2 tbz
 application/x-guitar-pro gp4
 application/x-gzip gz
+application/x-haihaisoft-drm
 application/x-hdf hdf he5 h5
 application/x-hep hep
 application/x-html+ruby rhtml
@@ -2082,11 +2128,15 @@ application/x-hwp
 application/x-hwp-v5
 application/x-ibooks+zip ibooks
 application/x-ica ica
+application/x-ichitaro jtd jtt jtdc
 application/x-ideas
 application/x-idl-save-file
+application/x-imagedisk
 application/x-imagemap imagemap imap
 application/x-install-instructions install
+application/x-intel-aml aml
 application/x-internet-archive arc
+application/x-ipynb+json ipynb
 application/x-isatab
 application/x-isatab-assay
 application/x-isatab-investigation
@@ -2106,17 +2156,26 @@ application/x-java-vm class
 application/x-javascript js mjs
 application/x-jeol-jdf jdf
 application/x-jigdo
+application/x-jw-cad jww jwc jws
 application/x-kdelnk
 application/x-killustrator kil
 application/x-koan skp skd skt skm
+application/x-krita kra
 application/x-latex ltx latex
+application/x-lego-lxf lxf
 application/x-lha
 application/x-lharc
+application/x-libreoffice-pack
+application/x-ligo-frame gwf
 application/x-lotus-123 wks
+application/x-lrzip lrz
+application/x-lua-bytecode luac
+application/x-lucene-index
 application/x-lz4 lz4
 application/x-lzh-compressed lha lzh
 application/x-lzip lz
 application/x-lzma lzma
+application/x-lzx lzx
 application/x-mac bin
 application/x-mac-compactpro cpt
 application/x-macbase64 bin
@@ -2135,6 +2194,7 @@ application/x-mach-o-object
 application/x-mach-o-preload
 application/x-mach-o-universal
 application/x-maker frm maker frame fm fb book fbdoc
+application/x-mame-chd chd
 application/x-mathcad mcd
 application/x-mathematica-old
 application/x-matlab-data mat
@@ -2143,17 +2203,23 @@ application/x-mbtiles
 application/x-memgraph memgraph
 application/x-mie mie
 application/x-mif mif
+application/x-mikrotik-npk npk
 application/x-mmm-digisonde
 application/x-mobipocket-ebook mobi prc
 application/x-monotone-source-repo
+application/x-mozlz4 jsonlz4 mozlz4 baklz4
+application/x-mpq mpq
 application/x-ms-application application
 application/x-ms-asx asx
 application/x-ms-compress-szdd
 application/x-ms-dos-executable exe
+application/x-ms-hlk-package hlkx hckx
 application/x-ms-installer msi msp mst
 application/x-ms-nls
 application/x-ms-owner
+application/x-ms-reader lit
 application/x-ms-shortcut lnk
+application/x-ms-thumbs-db
 application/x-ms-wmd wmd
 application/x-ms-wmz wmz
 application/x-ms-xbap xbap
@@ -2171,21 +2237,31 @@ application/x-msschedule scd
 application/x-msterminal trm
 application/x-msword doc dot wrd
 application/x-mswrite wri
+application/x-musescore mscz
 application/x-mysql-db
 application/x-mysql-misam-compressed-index myi
 application/x-mysql-misam-data myd
 application/x-mysql-misam-index
 application/x-mysql-table-definition
 application/x-navi-animation ani
+application/x-navitel-map
 application/x-nesrom nes
 application/x-netcdf nc cdf
+application/x-nexrad-level3
 application/x-ns-proxy-autoconfig pac
+application/x-nufx shk
+application/x-nupkg nupkg snupkg
+application/x-nwc nwc
 application/x-nzb nzb
 application/x-object
+application/x-openoffice-registry-cache
 application/x-openscad scad
 application/x-opera-extension oex
+application/x-osm-pbf osm.pbf
 application/x-pagemaker pm pm5 pt5
 application/x-parquet parquet
+application/x-pcp-archive
+application/x-pdfjs-bcmap bcmap
 application/x-pds
 application/x-perl pl pm
 application/x-pgp
@@ -2194,9 +2270,18 @@ application/x-pkcs7-certificates p7b spc
 application/x-pkcs7-certreqresp p7r
 application/x-pki-message
 application/x-plist
+application/x-powerbi pbix pbit
+application/x-procreate procreate
 application/x-project mpx
+application/x-promethean-flipchart
 application/x-prt prt
+application/x-ps3-package
+application/x-ps3-theme p3t
 application/x-python py
+application/x-python-bytecode pyc pyo
+application/x-python-pickle pkl pickle
+application/x-qemu-disk qcow qcow2
+application/x-qt-translation qm
 application/x-quattro-pro wq1 wq2 wkq qpw wb1 wb2 wb3
 application/x-quicktimeplayer qtl
 application/x-rar-compressed rar
@@ -2204,6 +2289,7 @@ application/x-remote_printing
 application/x-research-info-systems ris
 application/x-roxio-toast toast
 application/x-rpm rpm
+application/x-rpm-header
 application/x-rtf rtf
 application/x-ruby rb rbw
 application/x-sas sas
@@ -2225,6 +2311,8 @@ application/x-sas-utility su7 sas7butl
 application/x-sas-view sv7 sas7bvew
 application/x-sas-xport xpt xport
 application/x-sc
+application/x-scratch-project sb2 sb3
+application/x-selinux-policy-package
 application/x-set
 application/x-sfdu sfdu
 application/x-sh sh bash
@@ -2234,10 +2322,13 @@ application/x-sharedlib
 application/x-shockwave-flash swf
 application/x-sibelius sib
 application/x-silverlight-app xap
+application/x-sketch sketch
 application/x-SLA
 application/x-smarttech-notebook notebook
 application/x-snappy-framed sz
 application/x-solids
+application/x-source-bsp
+application/x-spectrum-rzx rzx
 application/x-spectrum-tzx tzx
 application/x-spss sav sbs sps spo spp
 application/x-spss-sav sav
@@ -2277,23 +2368,35 @@ application/x-tika-visio-ooxml
 application/x-tmx tmx
 application/x-toolbook tbk
 application/x-touhou
+application/x-trainz-cdp cdp
 application/x-troff t tr roff
 application/x-troff-man man
 application/x-troff-me me
 application/x-troff-ms ms
 application/x-u-star
+application/x-ubi-image ubi
+application/x-uboot-image
 application/x-uc2-compressed uc2
+application/x-ucsc-2bit 2bit
+application/x-unreal-uz uz uz2
 application/x-ustar ustar
+application/x-vcdiff vcdiff
 application/x-vhd
 application/x-vmdk vmdk
 application/x-VMSBACKUP bck
+application/x-vnd.corel.draw.document+zip
 application/x-vnd.datapackage+gz
 application/x-vnd.datapackage+json
 application/x-vnd.datapackage+zip
+application/x-vst-preset fxp fxb
 application/x-wacz
 application/x-wais-source src
+application/x-warcraft3-map w3m w3x
+application/x-warcraft3-replay w3g
 application/x-web-app-manifest+json webapp
 application/x-webarchive webarchive
+application/x-wfdb-annotation
+application/x-windows-kernel-dump
 application/x-Wingz wz wkz
 application/x-word doc dot
 application/x-wordperfect wp
@@ -2307,6 +2410,7 @@ application/x-x509-dsa-parameters
 application/x-x509-ec-parameters
 application/x-x509-key
 application/x-x509-next-ca-cert
+application/x-xdelta
 application/x-xfig fig
 application/x-xliff+xml xlf xliff
 application/x-xliff+zip xlz
@@ -2317,6 +2421,7 @@ application/x-zim
 application/x-zip-compressed zip
 application/x-zmachine z1 z2 z3 z4 z5 z6 z7 z8
 application/x-zoo zoo
+application/x-zsync zsync
 application/x400-bp
 application/x400.bp
 application/xacml+xml
@@ -2454,7 +2559,7 @@ audio/PCMU
 audio/PCMU-WB
 audio/prs.aaud
 audio/prs.elupon-eua
-audio/prs.sid
+audio/prs.sid sid psid
 audio/QCELP
 audio/raptorfec
 audio/RED
@@ -2535,12 +2640,14 @@ audio/webm weba webm
 audio/x-aac aac
 audio/x-adpcm
 audio/x-aiff aif aifc aiff
+audio/x-ape ape
 audio/x-caf caf
 audio/x-dec-adpcm
 audio/x-dec-basic
 audio/x-flac flac
 audio/x-m4a
 audio/x-matroska mka
+audio/x-mfi mld
 audio/x-midi mid midi kar
 audio/x-mod mod
 audio/x-mpegurl m3u
@@ -2553,8 +2660,12 @@ audio/x-pn-realaudio ra ram
 audio/x-pn-realaudio-plugin rmp rpm
 audio/x-psf psf1 psflib minipsf minipsf1 gslib minigsf
 audio/x-realaudio ra
+audio/x-rex2 rx2
+audio/x-s3m s3m
 audio/x-sap sap
+audio/x-soundfont sf2
 audio/x-wav wav
+audio/x-ym ym
 audio/xm xm
 chemical/x-cdx cdx
 chemical/x-cif cif
@@ -2608,7 +2719,7 @@ image/jphc
 image/jpm jpm jpgm
 image/jpx jpx jpf
 image/jxl jxl
-image/jxr
+image/jxr jxr wdp hdp
 image/jxrA
 image/jxrS
 image/jxs
@@ -2619,6 +2730,7 @@ image/ktx ktx
 image/ktx2
 image/naplps
 image/nitf ntf nitf
+image/openraster ora
 image/pdc
 image/pjpeg
 image/png png
@@ -2651,9 +2763,11 @@ image/vnd.fst fst
 image/vnd.fujixerox.edmics-mmr mmr
 image/vnd.fujixerox.edmics-rlc rlc
 image/vnd.globalgraphics.pgb pgb
+image/vnd.imgformats.ssimf
 image/vnd.microsoft.icon ico
 image/vnd.mix
 image/vnd.mozilla.apng
+image/vnd.ms-dds dds
 image/vnd.ms-modi mdi
 image/vnd.ms-photo wdp
 image/vnd.net-fpx npx
@@ -2713,6 +2827,7 @@ image/x-portable-arbitrarymap pam
 image/x-portable-bitmap pbm
 image/x-portable-graymap pgm
 image/x-portable-pixmap ppm
+image/x-quake-sprite spr
 image/x-raw-adobe dng
 image/x-raw-canon crw
 image/x-raw-casio bay
@@ -2740,6 +2855,7 @@ image/x-sigma-x3f x3f
 image/x-sony-arw arw
 image/x-sony-sr2 sr2
 image/x-sony-srf srf
+image/x-svm svm
 image/x-targa tga
 image/x-tga tga icb vda
 image/x-vnd.dgn dgn
@@ -2779,11 +2895,11 @@ message/tracking-status
 message/vnd.si.simp
 message/vnd.wfa.wsc
 message/x-emlx emlx
-model/3mf
+model/3mf 3mf
 model/e57 e57
 model/example
 model/gltf+json
-model/gltf-binary
+model/gltf-binary glb
 model/iges igs iges
 model/JT
 model/mesh msh mesh silo
@@ -2814,12 +2930,13 @@ model/vnd.opengex
 model/vnd.parasolid.transmit.binary x_b xmt_bin
 model/vnd.parasolid.transmit.text x_t xmt_txt
 model/vnd.pygrassreal.py3s
+model/vnd.pygrassreal.py4s
 model/vnd.pytha.pyox
 model/vnd.rosette.annotated-data-model
 model/vnd.sap.vds
 model/vnd.sdf3d.s3d
 model/vnd.usda
-model/vnd.usdz+zip
+model/vnd.usdz+zip usdz
 model/vnd.valve.source.compiled-map
 model/vnd.vtu vtu
 model/vrml wrl vrml
