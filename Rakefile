@@ -12,6 +12,7 @@ Hoe.plugins.delete :debug
 Hoe.plugins.delete :newb
 Hoe.plugins.delete :publish
 Hoe.plugins.delete :signing
+Hoe.plugins.delete :test
 
 Hoe.spec "mime-types-data" do
   developer("Austin Ziegler", "halostatue@gmail.com")

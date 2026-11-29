@@ -8,13 +8,11 @@
   [provisional media registry][provisional] and the
   [Apache Tika media registry][tika] as of the release date.
 
-
 ## 3.2026.1027 / 2026-10-27
 
 - Updated registry entries from the IANA [media registry][registry] and
   [provisional media registry][provisional] and the
   [Apache Tika media registry][tika] as of the release date.
-
 
 ## 3.2026.1020 / 2026-10-20
 
@@ -22,13 +20,11 @@
   [provisional media registry][provisional] and the
   [Apache Tika media registry][tika] as of the release date.
 
-
 ## 3.2026.1013 / 2026-10-13
 
 - Updated registry entries from the IANA [media registry][registry] and
   [provisional media registry][provisional] and the
   [Apache Tika media registry][tika] as of the release date.
-
 
 ## 3.2026.1006 / 2026-10-06
 
@@ -36,13 +32,11 @@
   [provisional media registry][provisional] and the
   [Apache Tika media registry][tika] as of the release date.
 
-
 ## 3.2026.0929 / 2026-09-29
 
 - Updated registry entries from the IANA [media registry][registry] and
   [provisional media registry][provisional] and the
   [Apache Tika media registry][tika] as of the release date.
-
 
 ## 3.2026.0922 / 2026-09-22
 
@@ -50,14 +44,11 @@
   [provisional media registry][provisional] and the
   [Apache Tika media registry][tika] as of the release date.
 
-
 ## 3.2026.0921 / 2026-09-21
 
 - Updated registry entries from the IANA [media registry][registry] and
   [provisional media registry][provisional] and the
   [Apache Tika media registry][tika] as of the release date.
-
-
 
 - Upgraded `hoe-halostatue` with a fix for YAML issues.
 
@@ -518,9 +509,9 @@
 
 - Internal changes:
 
-  - Update to latest version of Rubygems for testing.
+  - Update to latest version of RubyGems for testing.
 
-  - Remove restriction on Pysch version as that does not work well with
+  - Remove restriction on Psych version as that does not work well with
     current Rubies.
 
   - Fix a bug with the history generation on automatic updates.
@@ -635,7 +626,8 @@
   [Apache httpd media registry][httpd] as of the release date.
 
 - Added conversion utilities that support the `mini_mime` data format. These
-  have been ported from the [mini\_mime][mini_mime] repository. [#47][pull-47]
+  have been ported from the [`mini_mime`][mini_mime] repository.
+  [#47][pull-47]
 
 - Added IANA provisional media registries. Added some notes to CONTRIBUTING
   about the transient nature of the provisional registration data. This was
@@ -774,13 +766,15 @@
 
   - Adding `frozen_string_literal: true` to all Ruby files.
   - Applied some recommended readability and performance suggestions from
-    Rubocop. Ignored some style recommendations, too.
+    RuboCop. Ignored some style recommendations, too.
   - Replaced some cases of `foo.bar rescue nil` with `foo&.bar`.
 
 ## 3.2015.1120 / 2015-11-20
 
 - Extracted from [ruby-mime-types][rmt].
+
 - Added a [Code of Conduct][Code of Conduct].
+
 - The versioning has changed to be semantic on format plus date in two parts.
 
   - All registry formats have been updated to remove deprecated data.
