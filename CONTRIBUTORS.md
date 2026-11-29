@@ -5,6 +5,7 @@
 Thanks to everyone else who has contributed to mime-types:
 
 - Aaron Patterson
+- Andy Brody
 - Aggelos Avgerinos
 - Alessio Parma
 - Alex Balhatchet
