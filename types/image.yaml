@@ -432,6 +432,10 @@
 - !ruby/object:MIME::Type
   content-type: image/jxr
   encoding: base64
+  extensions:
+  - jxr
+  - wdp
+  - hdp
   xrefs:
     person:
     - ISO-IEC_JTC_1
@@ -439,7 +443,7 @@
     template:
     - image/jxr
   registered: true
-  sort-priority: 16
+  sort-priority: 13
 - !ruby/object:MIME::Type
   content-type: image/jxrA
   encoding: base64
@@ -546,6 +550,13 @@
   - nitf
   registered: false
   sort-priority: 46
+- !ruby/object:MIME::Type
+  content-type: image/openraster
+  encoding: base64
+  extensions:
+  - ora
+  registered: false
+  sort-priority: 47
 - !ruby/object:MIME::Type
   content-type: image/pdc
   encoding: base64
@@ -927,6 +938,16 @@
   registered: true
   sort-priority: 15
 - !ruby/object:MIME::Type
+  content-type: image/vnd.imgformats.ssimf
+  encoding: base64
+  xrefs:
+    person:
+    - Ahmad_NoorMohammed_Athania
+    template:
+    - image/vnd.imgformats.ssimf
+  registered: true
+  sort-priority: 16
+- !ruby/object:MIME::Type
   content-type: image/vnd.microsoft.icon
   encoding: base64
   extensions:
@@ -958,6 +979,13 @@
     - image/vnd.mozilla.apng
   registered: true
   sort-priority: 16
+- !ruby/object:MIME::Type
+  content-type: image/vnd.ms-dds
+  encoding: base64
+  extensions:
+  - dds
+  registered: false
+  sort-priority: 47
 - !ruby/object:MIME::Type
   content-type: image/vnd.ms-modi
   friendly:
@@ -1523,6 +1551,13 @@
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
+  content-type: image/x-quake-sprite
+  encoding: base64
+  extensions:
+  - spr
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
   content-type: image/x-raw-adobe
   encoding: base64
   extensions:
@@ -1727,6 +1762,13 @@
   encoding: base64
   extensions:
   - srf
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: image/x-svm
+  encoding: base64
+  extensions:
+  - svm
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type

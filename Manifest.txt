@@ -1,4 +1,4 @@
-.mise.toml
+AI_POLICY.md
 CHANGELOG.md
 CODE_OF_CONDUCT.md
 CONTRIBUTING.md
@@ -22,4 +22,5 @@ data/mime.use_instead.column
 data/mime.xrefs.column
 lib/mime-types-data.rb
 lib/mime/types/data.rb
+licences/MIT.txt
 licences/dco.txt

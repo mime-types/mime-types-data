@@ -1098,8 +1098,8 @@
   content-type: application/client-authentication+jwt
   encoding: base64
   xrefs:
-    draft:
-    - RFC-ietf-oauth-rfc7523bis-11
+    rfc:
+    - rfc10070
     template:
     - application/client-authentication+jwt
   registered: true
@@ -4943,6 +4943,16 @@
   registered: true
   sort-priority: 16
 - !ruby/object:MIME::Type
+  content-type: application/prs.ktb+zip
+  encoding: base64
+  xrefs:
+    person:
+    - Abdulrahman_Waleed
+    template:
+    - application/prs.ktb+zip
+  registered: true
+  sort-priority: 16
+- !ruby/object:MIME::Type
   content-type: application/prs.mayfile
   encoding: base64
   xrefs:
@@ -5013,6 +5023,16 @@
     - Maik_Stührenberg
     template:
     - application/prs.xsf+xml
+  registered: true
+  sort-priority: 16
+- !ruby/object:MIME::Type
+  content-type: application/prs.zbook
+  encoding: base64
+  xrefs:
+    person:
+    - Surya_Prakash_V
+    template:
+    - application/prs.zbook
   registered: true
   sort-priority: 16
 - !ruby/object:MIME::Type
@@ -6574,13 +6594,15 @@
 - !ruby/object:MIME::Type
   content-type: application/timestamp-reply
   encoding: base64
+  extensions:
+  - tsr
   xrefs:
     rfc:
     - rfc3161
     template:
     - application/timestamp-reply
   registered: true
-  sort-priority: 16
+  sort-priority: 15
 - !ruby/object:MIME::Type
   content-type: application/timestamped-data
   friendly:
@@ -8422,13 +8444,15 @@
 - !ruby/object:MIME::Type
   content-type: application/vnd.amazon.mobi8-ebook
   encoding: base64
+  extensions:
+  - azw3
   xrefs:
     person:
     - Kim_Scarborough
     template:
     - application/vnd.amazon.mobi8-ebook
   registered: true
-  sort-priority: 16
+  sort-priority: 15
 - !ruby/object:MIME::Type
   content-type: application/vnd.americandynamics.acc
   friendly:
@@ -9428,6 +9452,26 @@
   registered: true
   sort-priority: 16
 - !ruby/object:MIME::Type
+  content-type: application/vnd.codynamicslab.latch
+  encoding: base64
+  xrefs:
+    person:
+    - Mike_Holford
+    template:
+    - application/vnd.codynamicslab.latch
+  registered: true
+  sort-priority: 16
+- !ruby/object:MIME::Type
+  content-type: application/vnd.codynamicslab.latchdoc
+  encoding: base64
+  xrefs:
+    person:
+    - Mike_Holford
+    template:
+    - application/vnd.codynamicslab.latchdoc
+  registered: true
+  sort-priority: 16
+- !ruby/object:MIME::Type
   content-type: application/vnd.coffeescript
   encoding: base64
   xrefs:
@@ -9435,6 +9479,16 @@
     - Devyn_Collier_Johnson
     template:
     - application/vnd.coffeescript
+  registered: true
+  sort-priority: 16
+- !ruby/object:MIME::Type
+  content-type: application/vnd.colabox.fppd+json
+  encoding: base64
+  xrefs:
+    person:
+    - Oleksandr_Prokopchuk
+    template:
+    - application/vnd.colabox.fppd+json
   registered: true
   sort-priority: 16
 - !ruby/object:MIME::Type
@@ -9530,23 +9584,27 @@
 - !ruby/object:MIME::Type
   content-type: application/vnd.comicbook+zip
   encoding: base64
+  extensions:
+  - cbz
   xrefs:
     person:
     - Kim_Scarborough
     template:
     - application/vnd.comicbook+zip
   registered: true
-  sort-priority: 16
+  sort-priority: 15
 - !ruby/object:MIME::Type
   content-type: application/vnd.comicbook-rar
   encoding: base64
+  extensions:
+  - cbr
   xrefs:
     person:
     - Kim_Scarborough
     template:
     - application/vnd.comicbook-rar
   registered: true
-  sort-priority: 16
+  sort-priority: 15
 - !ruby/object:MIME::Type
   content-type: application/vnd.commerce-battelle
   encoding: base64
@@ -10739,6 +10797,16 @@
     - Iman_Schrock
     template:
     - application/vnd.emilia.authorization-evidence-challenge+json
+  registered: true
+  sort-priority: 16
+- !ruby/object:MIME::Type
+  content-type: application/vnd.emirian.blueprint
+  encoding: base64
+  xrefs:
+    person:
+    - Archiplexus_Architects_LLC
+    template:
+    - application/vnd.emirian.blueprint
   registered: true
   sort-priority: 16
 - !ruby/object:MIME::Type
@@ -12616,13 +12684,14 @@
   encoding: base64
   extensions:
   - pclxl
+  - pxl
   xrefs:
     person:
     - Bob_Pentecost
     template:
     - application/vnd.hp-PCLXL
   registered: true
-  sort-priority: 15
+  sort-priority: 14
 - !ruby/object:MIME::Type
   content-type: application/vnd.hsl
   encoding: base64
@@ -13743,6 +13812,16 @@
     - application/vnd.kodak-descriptor
   registered: true
   sort-priority: 15
+- !ruby/object:MIME::Type
+  content-type: application/vnd.krypteon.krpt
+  encoding: base64
+  xrefs:
+    person:
+    - Paul_N._Richer
+    template:
+    - application/vnd.krypteon.krpt
+  registered: true
+  sort-priority: 16
 - !ruby/object:MIME::Type
   content-type: application/vnd.las
   encoding: base64
@@ -19232,6 +19311,11 @@
   registered: true
   sort-priority: 16
 - !ruby/object:MIME::Type
+  content-type: application/vnd.sketchup.skp
+  encoding: base64
+  registered: false
+  sort-priority: 48
+- !ruby/object:MIME::Type
   content-type: application/vnd.smaf
   friendly:
     en: SMAF File
@@ -19374,6 +19458,14 @@
     - application/vnd.sqlite3
   registered: true
   sort-priority: 16
+- !ruby/object:MIME::Type
+  content-type: application/vnd.squashfs
+  encoding: base64
+  extensions:
+  - sqsh
+  - squashfs
+  registered: false
+  sort-priority: 46
 - !ruby/object:MIME::Type
   content-type: application/vnd.sri
   encoding: base64
@@ -21195,8 +21287,8 @@
   content-type: application/voucher-cms+json
   encoding: base64
   xrefs:
-    rfc:
-    - rfc8366
+    draft:
+    - RFC-ietf-anima-rfc8366bis-39
     template:
     - application/voucher-cms+json
   registered: true
@@ -21485,6 +21577,13 @@
   registered: false
   sort-priority: 175
 - !ruby/object:MIME::Type
+  content-type: application/x-3ds-max
+  encoding: base64
+  extensions:
+  - max
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
   content-type: application/x-7z-compressed
   friendly:
     en: 7-Zip
@@ -21543,6 +21642,11 @@
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
+  content-type: application/x-adobe-swatch-exchange
+  encoding: base64
+  registered: false
+  sort-priority: 48
+- !ruby/object:MIME::Type
   content-type: application/x-amf
   encoding: base64
   extensions:
@@ -21554,6 +21658,31 @@
   encoding: base64
   extensions:
   - adf
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: application/x-amiga-executable
+  encoding: base64
+  registered: false
+  sort-priority: 48
+- !ruby/object:MIME::Type
+  content-type: application/x-anki-package
+  encoding: base64
+  extensions:
+  - apkg
+  - colpkg
+  registered: false
+  sort-priority: 46
+- !ruby/object:MIME::Type
+  content-type: application/x-aportisdoc
+  encoding: base64
+  registered: false
+  sort-priority: 48
+- !ruby/object:MIME::Type
+  content-type: application/x-appinventor-project
+  encoding: base64
+  extensions:
+  - aia
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
@@ -21629,10 +21758,32 @@
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
+  content-type: application/x-autodesk-revit
+  encoding: base64
+  extensions:
+  - rvt
+  - rfa
+  - rte
+  - rft
+  registered: false
+  sort-priority: 44
+- !ruby/object:MIME::Type
   content-type: application/x-axcrypt
   encoding: base64
   extensions:
   - axx
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: application/x-bam
+  encoding: base64
+  registered: false
+  sort-priority: 48
+- !ruby/object:MIME::Type
+  content-type: application/x-bam-index
+  encoding: base64
+  extensions:
+  - bai
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
@@ -21676,6 +21827,20 @@
   registered: false
   sort-priority: 46
 - !ruby/object:MIME::Type
+  content-type: application/x-bigbed
+  encoding: base64
+  extensions:
+  - bigbed
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: application/x-bigwig
+  encoding: base64
+  extensions:
+  - bigwig
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
   content-type: application/x-bittorrent
   friendly:
     en: BitTorrent
@@ -21691,6 +21856,14 @@
   - bleep
   registered: false
   sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: application/x-blender
+  encoding: base64
+  extensions:
+  - blend
+  - blender
+  registered: false
+  sort-priority: 46
 - !ruby/object:MIME::Type
   content-type: application/x-blorb
   encoding: base64
@@ -21734,6 +21907,31 @@
   registered: false
   sort-priority: 45
 - !ruby/object:MIME::Type
+  content-type: application/x-casio-fxi
+  encoding: base64
+  extensions:
+  - fxi
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: application/x-casio-g1m
+  encoding: base64
+  extensions:
+  - g1m
+  - g1r
+  - g2m
+  - g2r
+  - g3m
+  registered: false
+  sort-priority: 43
+- !ruby/object:MIME::Type
+  content-type: application/x-cb7
+  encoding: base64
+  extensions:
+  - cb7
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
   content-type: application/x-cbr
   encoding: base64
   extensions:
@@ -21744,6 +21942,13 @@
   - cbz
   registered: false
   sort-priority: 43
+- !ruby/object:MIME::Type
+  content-type: application/x-cbt
+  encoding: base64
+  extensions:
+  - cbt
+  registered: false
+  sort-priority: 47
 - !ruby/object:MIME::Type
   content-type: application/x-cdf
   encoding: base64
@@ -21800,10 +22005,32 @@
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
+  content-type: application/x-clamav-database
+  encoding: base64
+  extensions:
+  - cvd
+  - cld
+  registered: false
+  sort-priority: 46
+- !ruby/object:MIME::Type
+  content-type: application/x-clamav-diff
+  encoding: base64
+  extensions:
+  - cdiff
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
   content-type: application/x-clariscad
   encoding: base64
   registered: false
   sort-priority: 48
+- !ruby/object:MIME::Type
+  content-type: application/x-commodore-tape
+  encoding: base64
+  extensions:
+  - t64
+  registered: false
+  sort-priority: 47
 - !ruby/object:MIME::Type
   content-type: application/x-compress
   encoding: base64
@@ -21851,6 +22078,13 @@
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
+  content-type: application/x-crossword
+  encoding: base64
+  extensions:
+  - puz
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
   content-type: application/x-csh
   friendly:
     en: C Shell Script
@@ -21888,6 +22122,14 @@
   registered: false
   sort-priority: 46
 - !ruby/object:MIME::Type
+  content-type: application/x-device-tree-blob
+  encoding: base64
+  extensions:
+  - dtbo
+  - itb
+  registered: false
+  sort-priority: 46
+- !ruby/object:MIME::Type
   content-type: application/x-dex
   encoding: base64
   extensions:
@@ -21920,6 +22162,11 @@
   - w3d
   registered: false
   sort-priority: 37
+- !ruby/object:MIME::Type
+  content-type: application/x-dmp
+  encoding: base64
+  registered: false
+  sort-priority: 48
 - !ruby/object:MIME::Type
   content-type: application/x-doom
   friendly:
@@ -22003,6 +22250,11 @@
   registered: false
   sort-priority: 176
 - !ruby/object:MIME::Type
+  content-type: application/x-elasto-mania-level
+  encoding: base64
+  registered: false
+  sort-priority: 48
+- !ruby/object:MIME::Type
   content-type: application/x-elc
   encoding: base64
   extensions:
@@ -22075,15 +22327,50 @@
   registered: false
   sort-priority: 48
 - !ruby/object:MIME::Type
+  content-type: application/x-extension-fcstd
+  encoding: base64
+  extensions:
+  - fcstd
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: application/x-fastcad
+  encoding: base64
+  extensions:
+  - fcw
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
   content-type: application/x-fat-diskimage
   encoding: base64
   registered: false
   sort-priority: 48
 - !ruby/object:MIME::Type
+  content-type: application/x-fbx
+  encoding: base64
+  extensions:
+  - fbx
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: application/x-fec
+  encoding: base64
+  extensions:
+  - fec
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
   content-type: application/x-fictionbook+xml
   encoding: base64
   extensions:
   - fb2
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: application/x-fictionbook3
+  encoding: base64
+  extensions:
+  - fb3
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
@@ -22093,6 +22380,11 @@
   - fp7
   registered: false
   sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: application/x-finale
+  encoding: base64
+  registered: false
+  sort-priority: 48
 - !ruby/object:MIME::Type
   content-type: application/x-font-adobe-metric
   encoding: base64
@@ -22262,12 +22554,31 @@
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
+  content-type: application/x-fritzing-bundle
+  encoding: base64
+  extensions:
+  - fzz
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
   content-type: application/x-futuresplash
   friendly:
     en: FutureSplash Animator
   encoding: base64
   extensions:
   - spl
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: application/x-garmin-gdb
+  encoding: base64
+  registered: false
+  sort-priority: 48
+- !ruby/object:MIME::Type
+  content-type: application/x-gbx
+  encoding: base64
+  extensions:
+  - gbx
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
@@ -22278,6 +22589,20 @@
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
+  content-type: application/x-gcov-data
+  encoding: base64
+  extensions:
+  - gcda
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: application/x-gcov-notes
+  encoding: base64
+  extensions:
+  - gcno
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
   content-type: application/x-geopackage
   encoding: base64
   extensions:
@@ -22285,7 +22610,20 @@
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
+  content-type: application/x-gettext-translation
+  encoding: base64
+  extensions:
+  - mo
+  - gmo
+  registered: false
+  sort-priority: 46
+- !ruby/object:MIME::Type
   content-type: application/x-ghostview
+  encoding: base64
+  registered: false
+  sort-priority: 48
+- !ruby/object:MIME::Type
+  content-type: application/x-git-pack
   encoding: base64
   registered: false
   sort-priority: 48
@@ -22357,6 +22695,11 @@
   registered: false
   sort-priority: 175
 - !ruby/object:MIME::Type
+  content-type: application/x-haihaisoft-drm
+  encoding: base64
+  registered: false
+  sort-priority: 48
+- !ruby/object:MIME::Type
   content-type: application/x-hdf
   friendly:
     en: Hierarchical Data Format
@@ -22420,12 +22763,26 @@
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
+  content-type: application/x-ichitaro
+  encoding: base64
+  extensions:
+  - jtd
+  - jtt
+  - jtdc
+  registered: false
+  sort-priority: 45
+- !ruby/object:MIME::Type
   content-type: application/x-ideas
   encoding: base64
   registered: false
   sort-priority: 48
 - !ruby/object:MIME::Type
   content-type: application/x-idl-save-file
+  encoding: base64
+  registered: false
+  sort-priority: 48
+- !ruby/object:MIME::Type
+  content-type: application/x-imagedisk
   encoding: base64
   registered: false
   sort-priority: 48
@@ -22445,10 +22802,24 @@
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
+  content-type: application/x-intel-aml
+  encoding: base64
+  extensions:
+  - aml
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
   content-type: application/x-internet-archive
   encoding: base64
   extensions:
   - arc
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: application/x-ipynb+json
+  encoding: base64
+  extensions:
+  - ipynb
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
@@ -22580,6 +22951,15 @@
   registered: false
   sort-priority: 48
 - !ruby/object:MIME::Type
+  content-type: application/x-jw-cad
+  encoding: base64
+  extensions:
+  - jww
+  - jwc
+  - jws
+  registered: false
+  sort-priority: 45
+- !ruby/object:MIME::Type
   content-type: application/x-kdelnk
   encoding: base64
   registered: false
@@ -22602,6 +22982,13 @@
   registered: false
   sort-priority: 44
 - !ruby/object:MIME::Type
+  content-type: application/x-krita
+  encoding: base64
+  extensions:
+  - kra
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
   content-type: application/x-latex
   friendly:
     en: LaTeX
@@ -22611,6 +22998,13 @@
   - latex
   registered: false
   sort-priority: 46
+- !ruby/object:MIME::Type
+  content-type: application/x-lego-lxf
+  encoding: base64
+  extensions:
+  - lxf
+  registered: false
+  sort-priority: 47
 - !ruby/object:MIME::Type
   content-type: application/x-lha
   encoding: base64
@@ -22622,6 +23016,18 @@
   registered: false
   sort-priority: 48
 - !ruby/object:MIME::Type
+  content-type: application/x-libreoffice-pack
+  encoding: base64
+  registered: false
+  sort-priority: 48
+- !ruby/object:MIME::Type
+  content-type: application/x-ligo-frame
+  encoding: base64
+  extensions:
+  - gwf
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
   content-type: application/x-lotus-123
   encoding: base64
   extensions:
@@ -22630,6 +23036,25 @@
   use-instead: application/vnd.lotus-1-2-3
   registered: false
   sort-priority: 175
+- !ruby/object:MIME::Type
+  content-type: application/x-lrzip
+  encoding: base64
+  extensions:
+  - lrz
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: application/x-lua-bytecode
+  encoding: base64
+  extensions:
+  - luac
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: application/x-lucene-index
+  encoding: base64
+  registered: false
+  sort-priority: 48
 - !ruby/object:MIME::Type
   content-type: application/x-lz4
   encoding: base64
@@ -22657,6 +23082,13 @@
   encoding: base64
   extensions:
   - lzma
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: application/x-lzx
+  encoding: base64
+  extensions:
+  - lzx
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
@@ -22766,6 +23198,13 @@
   registered: false
   sort-priority: 169
 - !ruby/object:MIME::Type
+  content-type: application/x-mame-chd
+  encoding: base64
+  extensions:
+  - chd
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
   content-type: application/x-mathcad
   encoding: base64
   extensions:
@@ -22818,6 +23257,13 @@
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
+  content-type: application/x-mikrotik-npk
+  encoding: base64
+  extensions:
+  - npk
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
   content-type: application/x-mmm-digisonde
   encoding: base64
   registered: false
@@ -22837,6 +23283,22 @@
   encoding: base64
   registered: false
   sort-priority: 48
+- !ruby/object:MIME::Type
+  content-type: application/x-mozlz4
+  encoding: base64
+  extensions:
+  - jsonlz4
+  - mozlz4
+  - baklz4
+  registered: false
+  sort-priority: 45
+- !ruby/object:MIME::Type
+  content-type: application/x-mpq
+  encoding: base64
+  extensions:
+  - mpq
+  registered: false
+  sort-priority: 47
 - !ruby/object:MIME::Type
   content-type: application/x-ms-application
   friendly:
@@ -22866,6 +23328,14 @@
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
+  content-type: application/x-ms-hlk-package
+  encoding: base64
+  extensions:
+  - hlkx
+  - hckx
+  registered: false
+  sort-priority: 46
+- !ruby/object:MIME::Type
   content-type: application/x-ms-installer
   encoding: base64
   extensions:
@@ -22885,12 +23355,24 @@
   registered: false
   sort-priority: 48
 - !ruby/object:MIME::Type
+  content-type: application/x-ms-reader
+  encoding: base64
+  extensions:
+  - lit
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
   content-type: application/x-ms-shortcut
   encoding: base64
   extensions:
   - lnk
   registered: false
   sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: application/x-ms-thumbs-db
+  encoding: base64
+  registered: false
+  sort-priority: 48
 - !ruby/object:MIME::Type
   content-type: application/x-ms-wmd
   friendly:
@@ -23068,6 +23550,13 @@
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
+  content-type: application/x-musescore
+  encoding: base64
+  extensions:
+  - mscz
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
   content-type: application/x-mysql-db
   encoding: base64
   registered: false
@@ -23104,6 +23593,11 @@
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
+  content-type: application/x-navitel-map
+  encoding: base64
+  registered: false
+  sort-priority: 48
+- !ruby/object:MIME::Type
   content-type: application/x-nesrom
   encoding: base64
   extensions:
@@ -23121,10 +23615,37 @@
   registered: false
   sort-priority: 46
 - !ruby/object:MIME::Type
+  content-type: application/x-nexrad-level3
+  encoding: base64
+  registered: false
+  sort-priority: 48
+- !ruby/object:MIME::Type
   content-type: application/x-ns-proxy-autoconfig
   encoding: base64
   extensions:
   - pac
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: application/x-nufx
+  encoding: base64
+  extensions:
+  - shk
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: application/x-nupkg
+  encoding: base64
+  extensions:
+  - nupkg
+  - snupkg
+  registered: false
+  sort-priority: 46
+- !ruby/object:MIME::Type
+  content-type: application/x-nwc
+  encoding: base64
+  extensions:
+  - nwc
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
@@ -23136,6 +23657,11 @@
   sort-priority: 47
 - !ruby/object:MIME::Type
   content-type: application/x-object
+  encoding: base64
+  registered: false
+  sort-priority: 48
+- !ruby/object:MIME::Type
+  content-type: application/x-openoffice-registry-cache
   encoding: base64
   registered: false
   sort-priority: 48
@@ -23154,6 +23680,13 @@
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
+  content-type: application/x-osm-pbf
+  encoding: base64
+  extensions:
+  - osm.pbf
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
   content-type: application/x-pagemaker
   encoding: base64
   extensions:
@@ -23167,6 +23700,18 @@
   encoding: base64
   extensions:
   - parquet
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: application/x-pcp-archive
+  encoding: base64
+  registered: false
+  sort-priority: 48
+- !ruby/object:MIME::Type
+  content-type: application/x-pdfjs-bcmap
+  encoding: base64
+  extensions:
+  - bcmap
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
@@ -23233,12 +23778,32 @@
   registered: false
   sort-priority: 48
 - !ruby/object:MIME::Type
+  content-type: application/x-powerbi
+  encoding: base64
+  extensions:
+  - pbix
+  - pbit
+  registered: false
+  sort-priority: 46
+- !ruby/object:MIME::Type
+  content-type: application/x-procreate
+  encoding: base64
+  extensions:
+  - procreate
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
   content-type: application/x-project
   encoding: base64
   extensions:
   - mpx
   registered: false
   sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: application/x-promethean-flipchart
+  encoding: base64
+  registered: false
+  sort-priority: 48
 - !ruby/object:MIME::Type
   content-type: application/x-prt
   encoding: base64
@@ -23247,10 +23812,53 @@
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
+  content-type: application/x-ps3-package
+  encoding: base64
+  registered: false
+  sort-priority: 48
+- !ruby/object:MIME::Type
+  content-type: application/x-ps3-theme
+  encoding: base64
+  extensions:
+  - p3t
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
   content-type: application/x-python
   encoding: 8bit
   extensions:
   - py
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: application/x-python-bytecode
+  encoding: base64
+  extensions:
+  - pyc
+  - pyo
+  registered: false
+  sort-priority: 46
+- !ruby/object:MIME::Type
+  content-type: application/x-python-pickle
+  encoding: base64
+  extensions:
+  - pkl
+  - pickle
+  registered: false
+  sort-priority: 46
+- !ruby/object:MIME::Type
+  content-type: application/x-qemu-disk
+  encoding: base64
+  extensions:
+  - qcow
+  - qcow2
+  registered: false
+  sort-priority: 46
+- !ruby/object:MIME::Type
+  content-type: application/x-qt-translation
+  encoding: base64
+  extensions:
+  - qm
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
@@ -23308,6 +23916,11 @@
   - rpm
   registered: false
   sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: application/x-rpm-header
+  encoding: base64
+  registered: false
+  sort-priority: 48
 - !ruby/object:MIME::Type
   content-type: application/x-rtf
   encoding: base64
@@ -23471,6 +24084,19 @@
   registered: false
   sort-priority: 48
 - !ruby/object:MIME::Type
+  content-type: application/x-scratch-project
+  encoding: base64
+  extensions:
+  - sb2
+  - sb3
+  registered: false
+  sort-priority: 46
+- !ruby/object:MIME::Type
+  content-type: application/x-selinux-policy-package
+  encoding: base64
+  registered: false
+  sort-priority: 48
+- !ruby/object:MIME::Type
   content-type: application/x-set
   encoding: base64
   registered: false
@@ -23539,6 +24165,13 @@
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
+  content-type: application/x-sketch
+  encoding: base64
+  extensions:
+  - sketch
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
   content-type: application/x-SLA
   encoding: base64
   registered: false
@@ -23562,6 +24195,18 @@
   encoding: base64
   registered: false
   sort-priority: 48
+- !ruby/object:MIME::Type
+  content-type: application/x-source-bsp
+  encoding: base64
+  registered: false
+  sort-priority: 48
+- !ruby/object:MIME::Type
+  content-type: application/x-spectrum-rzx
+  encoding: base64
+  extensions:
+  - rzx
+  registered: false
+  sort-priority: 47
 - !ruby/object:MIME::Type
   content-type: application/x-spectrum-tzx
   encoding: base64
@@ -23833,6 +24478,13 @@
   registered: false
   sort-priority: 48
 - !ruby/object:MIME::Type
+  content-type: application/x-trainz-cdp
+  encoding: base64
+  extensions:
+  - cdp
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
   content-type: application/x-troff
   encoding: base64
   extensions:
@@ -23872,6 +24524,18 @@
   registered: false
   sort-priority: 176
 - !ruby/object:MIME::Type
+  content-type: application/x-ubi-image
+  encoding: base64
+  extensions:
+  - ubi
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: application/x-uboot-image
+  encoding: base64
+  registered: false
+  sort-priority: 48
+- !ruby/object:MIME::Type
   content-type: application/x-uc2-compressed
   encoding: base64
   extensions:
@@ -23879,12 +24543,34 @@
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
+  content-type: application/x-ucsc-2bit
+  encoding: base64
+  extensions:
+  - 2bit
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: application/x-unreal-uz
+  encoding: base64
+  extensions:
+  - uz
+  - uz2
+  registered: false
+  sort-priority: 46
+- !ruby/object:MIME::Type
   content-type: application/x-ustar
   friendly:
     en: Ustar (Uniform Standard Tape Archive)
   encoding: base64
   extensions:
   - ustar
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: application/x-vcdiff
+  encoding: base64
+  extensions:
+  - vcdiff
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
@@ -23907,6 +24593,11 @@
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
+  content-type: application/x-vnd.corel.draw.document+zip
+  encoding: base64
+  registered: false
+  sort-priority: 48
+- !ruby/object:MIME::Type
   content-type: application/x-vnd.datapackage+gz
   encoding: base64
   registered: false
@@ -23922,6 +24613,14 @@
   registered: false
   sort-priority: 48
 - !ruby/object:MIME::Type
+  content-type: application/x-vst-preset
+  encoding: base64
+  extensions:
+  - fxp
+  - fxb
+  registered: false
+  sort-priority: 46
+- !ruby/object:MIME::Type
   content-type: application/x-wacz
   encoding: base64
   registered: false
@@ -23933,6 +24632,21 @@
   encoding: base64
   extensions:
   - src
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: application/x-warcraft3-map
+  encoding: base64
+  extensions:
+  - w3m
+  - w3x
+  registered: false
+  sort-priority: 46
+- !ruby/object:MIME::Type
+  content-type: application/x-warcraft3-replay
+  encoding: base64
+  extensions:
+  - w3g
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type
@@ -23949,6 +24663,16 @@
   - webarchive
   registered: false
   sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: application/x-wfdb-annotation
+  encoding: base64
+  registered: false
+  sort-priority: 48
+- !ruby/object:MIME::Type
+  content-type: application/x-windows-kernel-dump
+  encoding: base64
+  registered: false
+  sort-priority: 48
 - !ruby/object:MIME::Type
   content-type: application/x-Wingz
   encoding: base64
@@ -24061,6 +24785,11 @@
   registered: true
   sort-priority: 16
 - !ruby/object:MIME::Type
+  content-type: application/x-xdelta
+  encoding: base64
+  registered: false
+  sort-priority: 48
+- !ruby/object:MIME::Type
   content-type: application/x-xfig
   friendly:
     en: Xfig
@@ -24140,6 +24869,13 @@
   encoding: base64
   extensions:
   - zoo
+  registered: false
+  sort-priority: 47
+- !ruby/object:MIME::Type
+  content-type: application/x-zsync
+  encoding: base64
+  extensions:
+  - zsync
   registered: false
   sort-priority: 47
 - !ruby/object:MIME::Type

@@ -2,6 +2,8 @@
 - !ruby/object:MIME::Type
   content-type: model/3mf
   encoding: base64
+  extensions:
+  - 3mf
   xrefs:
     uri:
     - http://www.3mf.io/specification
@@ -11,7 +13,7 @@
     template:
     - model/3mf
   registered: true
-  sort-priority: 16
+  sort-priority: 15
 - !ruby/object:MIME::Type
   content-type: model/e57
   encoding: base64
@@ -48,6 +50,8 @@
 - !ruby/object:MIME::Type
   content-type: model/gltf-binary
   encoding: base64
+  extensions:
+  - glb
   xrefs:
     person:
     - Khronos
@@ -55,7 +59,7 @@
     template:
     - model/gltf-binary
   registered: true
-  sort-priority: 16
+  sort-priority: 15
 - !ruby/object:MIME::Type
   content-type: model/iges
   friendly:
@@ -399,6 +403,16 @@
   registered: true
   sort-priority: 16
 - !ruby/object:MIME::Type
+  content-type: model/vnd.pygrassreal.py4s
+  encoding: base64
+  xrefs:
+    person:
+    - Prachaya_Buapad
+    template:
+    - model/vnd.pygrassreal.py4s
+  registered: true
+  sort-priority: 16
+- !ruby/object:MIME::Type
   content-type: model/vnd.pytha.pyox
   encoding: base64
   xrefs:
@@ -452,13 +466,15 @@
 - !ruby/object:MIME::Type
   content-type: model/vnd.usdz+zip
   encoding: base64
+  extensions:
+  - usdz
   xrefs:
     person:
     - Sebastian_Grassia
     template:
     - model/vnd.usdz+zip
   registered: true
-  sort-priority: 16
+  sort-priority: 15
 - !ruby/object:MIME::Type
   content-type: model/vnd.valve.source.compiled-map
   encoding: base64

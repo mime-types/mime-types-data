@@ -471,6 +471,8 @@ en^CU-Writer
 -
 -
 -
+-
+-
 en^Portable Symmetric Key Container
 -
 -
@@ -895,6 +897,9 @@ en^ClueTrust CartoMobile - Config Package
 -
 -
 -
+-
+-
+-
 en^Sixth Floor Media - CommonSpace
 en^CIM Database
 -
@@ -993,6 +998,7 @@ en^DynaGeo
 -
 -
 en^EcoWin Chart
+-
 -
 -
 -
@@ -1260,6 +1266,7 @@ en^Kinar Applications
 -
 en^SSEYO Koan Play File
 en^Kodak Storyshare
+-
 -
 -
 en^Laser App Enterprise
@@ -1754,6 +1761,7 @@ en^SimTech MindMapper
 -
 -
 -
+-
 en^SMAF File
 -
 en^SMART Technologies Apps
@@ -1765,6 +1773,7 @@ en^SMART Technologies Apps
 en^SudokuMagic
 en^TIBCO Spotfire
 en^TIBCO Spotfire
+-
 -
 -
 -
@@ -1958,10 +1967,16 @@ en^WinHelp
 en^WSDL - Web Services Description Language
 en^Web Services Policy
 -
+-
 en^7-Zip
 en^AbiWord
 -
 en^Ace Archive
+-
+-
+-
+-
+-
 -
 -
 -
@@ -1978,7 +1993,12 @@ en^Adobe (Macropedia) Authorware - Map
 en^Adobe (Macropedia) Authorware - Segment File
 -
 -
+-
+-
+-
 en^Binary CPIO Archive
+-
+-
 -
 -
 -
@@ -1988,8 +2008,13 @@ en^BitTorrent
 -
 -
 -
+-
 en^Bzip Archive
 en^Bzip2 Archive
+-
+-
+-
+-
 -
 -
 en^Video CD
@@ -2004,14 +2029,20 @@ en^Portable Game Notation (Chess Games)
 -
 -
 -
+-
+-
+-
 en^CPIO Archive
+-
 en^C Shell Script
 -
 -
 en^Debian Package
 -
 -
+-
 en^Adobe Shockwave Player
+-
 en^Doom Video Game
 -
 -
@@ -2020,6 +2051,13 @@ en^Digital Talking Book
 en^Digital Talking Book - Resource File
 -
 en^Device Independent File Format (DVI)
+-
+-
+-
+-
+-
+-
+-
 -
 -
 -
@@ -2061,7 +2099,14 @@ en^PostScript Fonts
 -
 -
 -
+-
 en^FutureSplash Animator
+-
+-
+-
+-
+-
+-
 -
 -
 -
@@ -2071,6 +2116,7 @@ en^Gnumeric
 -
 -
 en^GNU Tar Files
+-
 -
 -
 en^Hierarchical Data Format
@@ -2098,7 +2144,13 @@ en^Hierarchical Data Format
 -
 -
 -
+-
+-
+-
+-
 en^Java Network Launching Protocol
+-
+-
 -
 -
 -
@@ -2144,9 +2196,23 @@ en^LaTeX
 -
 -
 -
+-
+-
+-
+-
+-
+-
+-
+-
+-
 en^Mobipocket
 -
+-
+-
 en^Microsoft ClickOnce
+-
+-
+-
 -
 -
 -
@@ -2178,7 +2244,17 @@ en^Microsoft Wordpad
 -
 -
 -
+-
+-
 en^Network Common Data Form (NetCDF)
+-
+-
+-
+-
+-
+-
+-
+-
 -
 -
 -
@@ -2192,6 +2268,15 @@ en^Network Common Data Form (NetCDF)
 en^PKCS #12 - Personal Information Exchange Syntax Standard
 en^PKCS #7 - Cryptographic Message Syntax Standard (Certificates)
 en^PKCS #7 - Cryptographic Message Syntax Standard (Certificate Request Response)
+-
+-
+-
+-
+-
+-
+-
+-
+-
 -
 -
 -
@@ -2227,6 +2312,9 @@ en^RAR Archive
 -
 -
 -
+-
+-
+-
 en^Bourne Shell Script
 -
 en^Shell Archive
@@ -2234,6 +2322,9 @@ en^Shell Archive
 en^Adobe Flash
 -
 en^Microsoft Silverlight
+-
+-
+-
 -
 -
 -
@@ -2283,7 +2374,15 @@ en^GNU Texinfo Document
 -
 -
 -
+-
+-
+-
+-
+-
 en^Ustar (Uniform Standard Tape Archive)
+-
+-
+-
 -
 -
 -
@@ -2300,7 +2399,12 @@ en^WAIS Source
 -
 -
 -
+-
+-
+-
+-
 en^X.509 Certificate
+-
 -
 -
 -
@@ -2315,6 +2419,7 @@ en^XPInstall - Mozilla
 -
 -
 en^Zip Archive
+-
 -
 -
 -
@@ -2543,6 +2648,8 @@ en^Audio Interchange File Format
 -
 -
 -
+-
+-
 en^M3U (Multimedia Playlist)
 en^Microsoft Windows Media Audio Redirector
 en^Microsoft Windows Media Audio
@@ -2554,7 +2661,11 @@ en^Real Audio Sound
 -
 -
 -
+-
+-
+-
 en^Waveform Audio File Format (WAV)
+-
 -
 en^ChemDraw eXchange file
 en^Crystallographic Interchange Format
@@ -2621,6 +2732,7 @@ en^OpenGL Textures (KTX)
 -
 -
 -
+-
 en^Portable Network Graphics (PNG)
 -
 en^BTIF
@@ -2650,6 +2762,8 @@ en^FlashPix
 en^FAST Search & Transfer ASA
 en^EDMICS 2000
 en^EDMICS 2000
+-
+-
 -
 -
 -
@@ -2735,11 +2849,13 @@ en^Portable Pixmap Format
 -
 -
 -
+-
 en^Silicon Graphics RGB Bitmap
 en^Sigma Raw Image
 en^Sony Raw Image
 en^Sony Raw Image
 en^Sony Raw Image
+-
 -
 -
 -
@@ -2810,6 +2926,7 @@ en^Geometric Description Language (GDL)
 en^Gen-Trix Studio
 -
 en^Virtue MTS
+-
 -
 -
 -
