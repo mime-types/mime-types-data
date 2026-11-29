@@ -106,6 +106,7 @@ jobs:
           RUBYGEMS_VERSION: ${{ steps.rubygems.outputs.version }}
 
       - name: Get gem version
+        id: version
         run: |
           echo gem_version="$(rake version)" >>"${GITHUB_OUTPUT}"
 
@@ -113,6 +114,7 @@ jobs:
         env:
           GIT_AUTHOR_NAME: ${{ steps.bot.outputs.name }}
           GIT_AUTHOR_EMAIL: ${{ steps.bot.outputs.email }}
+          gem_version: ${{ steps.version.outputs.gem_version }}
         run: |
           rake gemspec
 
