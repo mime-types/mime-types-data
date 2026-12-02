@@ -9156,6 +9156,16 @@
   registered: true
   sort-priority: 16
 - !ruby/object:MIME::Type
+  content-type: application/vnd.c3voc.schedule+json
+  encoding: base64
+  xrefs:
+    person:
+    - Andreas_Hubel
+    template:
+    - application/vnd.c3voc.schedule+json
+  registered: true
+  sort-priority: 16
+- !ruby/object:MIME::Type
   content-type: application/vnd.c3voc.schedule+xml
   encoding: base64
   xrefs:
@@ -11202,6 +11212,16 @@
     - Pete_Resnick
     template:
     - application/vnd.eudora.data
+  registered: true
+  sort-priority: 16
+- !ruby/object:MIME::Type
+  content-type: application/vnd.evdelion.utlagg+json
+  encoding: base64
+  xrefs:
+    person:
+    - Mattias_Johansson
+    template:
+    - application/vnd.evdelion.utlagg+json
   registered: true
   sort-priority: 16
 - !ruby/object:MIME::Type
@@ -18350,7 +18370,7 @@
   encoding: base64
   xrefs:
     person:
-    - Cuneyt_Ozturk
+    - Cüneyt_Öztürk
     template:
     - application/vnd.prml+yaml
   registered: true
@@ -20723,6 +20743,16 @@
     - Priya_Dandawate
     template:
     - application/vnd.windows.devicepairing
+  registered: true
+  sort-priority: 16
+- !ruby/object:MIME::Type
+  content-type: application/vnd.wiredwebservices.wws
+  encoding: base64
+  xrefs:
+    person:
+    - Wired_Web_Services_Pty_Ltd
+    template:
+    - application/vnd.wiredwebservices.wws
   registered: true
   sort-priority: 16
 - !ruby/object:MIME::Type
