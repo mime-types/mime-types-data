@@ -858,6 +858,7 @@ person^Bryan_Blank^NCGIS|template^application/vnd.bpf3
 person^Philippe_Imoucha|template^application/vnd.businessobjects
 person^Brent_Moore|template^application/vnd.byu.uapi+json
 person^Kamila_Szewczyk|template^application/vnd.bzip3
+person^Andreas_Hubel|template^application/vnd.c3voc.schedule+json
 person^Andreas_Hubel|template^application/vnd.c3voc.schedule+xml
 person^Joerg_Falkenberg|template^application/vnd.cab-jscript
 person^Shin_Muto|template^application/vnd.canon-cpdl
@@ -1046,6 +1047,7 @@ person^Shicheng_Hu|template^application/vnd.etsi.tsl+xml
 person^Shicheng_Hu|template^application/vnd.etsi.tsl.der
 person^Hervé_Kasparian|template^application/vnd.eu.kasparian.car+json
 person^Pete_Resnick|template^application/vnd.eudora.data
+person^Mattias_Johansson|template^application/vnd.evdelion.utlagg+json
 person^James_Bellinger|template^application/vnd.evolv.ecig.profile
 person^James_Bellinger|template^application/vnd.evolv.ecig.settings
 person^James_Bellinger|template^application/vnd.evolv.ecig.theme
@@ -1675,7 +1677,7 @@ person^Graham_Leggett|template^application/vnd.pp.systemverify+xml
 person^Juoko_Tenhunen|template^application/vnd.preminet
 person^Roman_Smolgovsky|template^application/vnd.previewsystems.box
 person^Thomas_Hern|template^application/vnd.prismatic
-person^Cuneyt_Ozturk|template^application/vnd.prml+yaml
+person^Cüneyt_Öztürk|template^application/vnd.prml+yaml
 person^Tianyu_Zhang|template^application/vnd.project-graph
 person^Pete_Hoch|template^application/vnd.proteus.magazine
 person^Kristopher_Durski|template^application/vnd.psfs
@@ -1891,6 +1893,7 @@ person^Dr._Jun_Tian^Wi-Fi_Alliance|template^application/vnd.wfa.dpp
 person^Mick_Conley|template^application/vnd.wfa.p2p
 person^Wi-Fi_Alliance|template^application/vnd.wfa.wsc
 person^Priya_Dandawate|template^application/vnd.windows.devicepairing
+person^Wired_Web_Services_Pty_Ltd|template^application/vnd.wiredwebservices.wws
 person^Rubén_Fabián_Beltrán_del_Río_Vara|template^application/vnd.wmap
 person^Thomas_Kjornes|template^application/vnd.wmc
 person^Prakash_Iyer^Thinh_Nguyenphu|template^application/vnd.wmf.bootstrap

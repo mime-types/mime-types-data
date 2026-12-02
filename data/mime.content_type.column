@@ -858,6 +858,7 @@ application/vnd.bpf3
 application/vnd.businessobjects rep
 application/vnd.byu.uapi+json
 application/vnd.bzip3
+application/vnd.c3voc.schedule+json
 application/vnd.c3voc.schedule+xml
 application/vnd.cab-jscript
 application/vnd.canon-cpdl
@@ -1046,6 +1047,7 @@ application/vnd.etsi.tsl+xml
 application/vnd.etsi.tsl.der
 application/vnd.eu.kasparian.car+json
 application/vnd.eudora.data
+application/vnd.evdelion.utlagg+json
 application/vnd.evolv.ecig.profile
 application/vnd.evolv.ecig.settings
 application/vnd.evolv.ecig.theme
@@ -1891,6 +1893,7 @@ application/vnd.wfa.dpp
 application/vnd.wfa.p2p
 application/vnd.wfa.wsc
 application/vnd.windows.devicepairing
+application/vnd.wiredwebservices.wws
 application/vnd.wmap
 application/vnd.wmc
 application/vnd.wmf.bootstrap
