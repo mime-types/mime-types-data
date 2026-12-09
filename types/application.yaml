@@ -23086,6 +23086,11 @@
   registered: false
   sort-priority: 48
 - !ruby/object:MIME::Type
+  content-type: application/x-lvm2
+  encoding: base64
+  registered: false
+  sort-priority: 48
+- !ruby/object:MIME::Type
   content-type: application/x-lz4
   encoding: base64
   extensions:
@@ -23627,6 +23632,14 @@
   encoding: base64
   registered: false
   sort-priority: 48
+- !ruby/object:MIME::Type
+  content-type: application/x-ndjson
+  encoding: base64
+  extensions:
+  - jsonl
+  - ndjson
+  registered: false
+  sort-priority: 46
 - !ruby/object:MIME::Type
   content-type: application/x-nesrom
   encoding: base64
@@ -24271,6 +24284,11 @@
   sort-priority: 47
 - !ruby/object:MIME::Type
   content-type: application/x-sqlite3
+  encoding: base64
+  registered: false
+  sort-priority: 48
+- !ruby/object:MIME::Type
+  content-type: application/x-sqlserver-compact
   encoding: base64
   registered: false
   sort-priority: 48

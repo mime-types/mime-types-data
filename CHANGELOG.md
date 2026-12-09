@@ -2,6 +2,13 @@
 
 <!-- automatic-release -->
 
+## 3.2026.1209 / 2026-12-09
+
+- Updated registry entries from the IANA [media registry][registry] and
+  [provisional media registry][provisional] and the
+  [Apache Tika media registry][tika] as of the release date.
+
+
 ## 3.2026.1202 / 2026-12-02
 
 - Updated registry entries from the IANA [media registry][registry] and

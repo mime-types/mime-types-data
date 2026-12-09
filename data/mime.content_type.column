@@ -2174,6 +2174,7 @@ application/x-lotus-123 wks
 application/x-lrzip lrz
 application/x-lua-bytecode luac
 application/x-lucene-index
+application/x-lvm2
 application/x-lz4 lz4
 application/x-lzh-compressed lha lzh
 application/x-lzip lz
@@ -2248,6 +2249,7 @@ application/x-mysql-misam-index
 application/x-mysql-table-definition
 application/x-navi-animation ani
 application/x-navitel-map
+application/x-ndjson jsonl ndjson
 application/x-nesrom nes
 application/x-netcdf nc cdf
 application/x-nexrad-level3
@@ -2337,6 +2339,7 @@ application/x-spss sav sbs sps spo spp
 application/x-spss-sav sav
 application/x-sql sql
 application/x-sqlite3
+application/x-sqlserver-compact
 application/x-staroffice-template vor
 application/x-stata-do do
 application/x-stata-dta dta
