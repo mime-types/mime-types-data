@@ -661,6 +661,7 @@ jpm           image/jpm                                                         
 jpx           image/jpx                                                                 base64          
 js            text/javascript                                                           quoted-printable
 json          application/json                                                          8bit            
+jsonl         application/x-ndjson                                                      base64          
 jsonlz4       application/x-mozlz4                                                      base64          
 jsonml        application/jsonml+json                                                   base64          
 jsp           text/x-jsp                                                                quoted-printable
@@ -905,6 +906,7 @@ nb            application/mathematica                                           
 nbp           application/vnd.wolfram.player                                            base64          
 nc            application/x-netcdf                                                      base64          
 ncx           application/x-dtbncx+xml                                                  base64          
+ndjson        application/x-ndjson                                                      base64          
 nef           image/x-raw-nikon                                                         base64          
 nes           application/x-nesrom                                                      base64          
 nfo           text/x-nfo                                                                quoted-printable

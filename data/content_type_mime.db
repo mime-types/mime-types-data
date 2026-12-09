@@ -690,6 +690,7 @@ wri         application/x-mswrite                                               
 mscz        application/x-musescore                                                   base64          
 myi         application/x-mysql-misam-compressed-index                                base64          
 myd         application/x-mysql-misam-data                                            base64          
+jsonl       application/x-ndjson                                                      base64          
 nes         application/x-nesrom                                                      base64          
 nc          application/x-netcdf                                                      base64          
 pac         application/x-ns-proxy-autoconfig                                         base64          
