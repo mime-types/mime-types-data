@@ -152,6 +152,7 @@ application/davmount+xml davmount
 application/dc+sd-jwt
 application/dca-rft
 application/DCD
+application/ddi-codebook+xml
 application/dec-dx
 application/deflate
 application/dialog-info+xml
@@ -257,6 +258,7 @@ application/ibe-key-request+xml
 application/ibe-pkg-reply+xml
 application/ibe-pp-data
 application/iges
+application/iirds+zip
 application/illustrator ai
 application/illustrator+ps
 application/im-iscomposing+xml

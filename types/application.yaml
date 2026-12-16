@@ -1596,6 +1596,15 @@
   registered: true
   sort-priority: 16
 - !ruby/object:MIME::Type
+  content-type: application/ddi-codebook+xml
+  encoding: base64
+  xrefs:
+    person:
+    - Knut_Wenzig
+  registered: true
+  provisional: true
+  sort-priority: 80
+- !ruby/object:MIME::Type
   content-type: application/dec-dx
   encoding: base64
   xrefs:
@@ -2698,6 +2707,15 @@
     - application/iges
   registered: true
   sort-priority: 16
+- !ruby/object:MIME::Type
+  content-type: application/iirds+zip
+  encoding: base64
+  xrefs:
+    person:
+    - Andreas_Breyer
+  registered: true
+  provisional: true
+  sort-priority: 80
 - !ruby/object:MIME::Type
   content-type: application/illustrator
   encoding: base64

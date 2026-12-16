@@ -152,6 +152,7 @@ rfc^rfc4709|template^application/davmount+xml
 draft^draft-ietf-oauth-sd-jwt-vc-18
 person^Larry_Campbell|template^application/dca-rft
 person^ASAM^Bernd_Wenzel|template^application/DCD
+person^Knut_Wenzig
 person^Larry_Campbell|template^application/dec-dx
 person^David_Clunie
 rfc^rfc4235|template^application/dialog-info+xml
@@ -257,6 +258,7 @@ rfc^rfc5408|template^application/ibe-key-request+xml
 rfc^rfc5408|template^application/ibe-pkg-reply+xml
 rfc^rfc5408|template^application/ibe-pp-data
 person^Curtis_Parks|template^application/iges
+person^Andreas_Breyer
 -
 -
 rfc^rfc3994|template^application/im-iscomposing+xml
