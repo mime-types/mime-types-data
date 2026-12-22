@@ -2765,6 +2765,7 @@ image/vnd.dvb.subtitle sub
 image/vnd.dwg dwg
 image/vnd.dxb dxb
 image/vnd.dxf dxf
+image/vnd.fabrictd.fraw
 image/vnd.fastbidsheet fbs
 image/vnd.fpx fpx
 image/vnd.fst fst
