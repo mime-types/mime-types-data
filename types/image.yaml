@@ -856,6 +856,16 @@
   registered: true
   sort-priority: 15
 - !ruby/object:MIME::Type
+  content-type: image/vnd.fabrictd.fraw
+  encoding: base64
+  xrefs:
+    person:
+    - Fabrizio_Piovano
+    template:
+    - image/vnd.fabrictd.fraw
+  registered: true
+  sort-priority: 16
+- !ruby/object:MIME::Type
   content-type: image/vnd.fastbidsheet
   friendly:
     en: FastBid Sheet
