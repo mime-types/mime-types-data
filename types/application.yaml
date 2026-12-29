@@ -1570,10 +1570,11 @@
   encoding: base64
   xrefs:
     draft:
-    - draft-ietf-oauth-sd-jwt-vc-18
+    - RFC-ietf-oauth-sd-jwt-vc-28
+    template:
+    - application/dc+sd-jwt
   registered: true
-  provisional: true
-  sort-priority: 80
+  sort-priority: 16
 - !ruby/object:MIME::Type
   content-type: application/dca-rft
   encoding: base64
@@ -5350,6 +5351,16 @@
   registered: true
   sort-priority: 16
 - !ruby/object:MIME::Type
+  content-type: application/rpki-aspa
+  encoding: base64
+  xrefs:
+    draft:
+    - RFC-ietf-sidrops-aspa-profile-34
+    template:
+    - application/rpki-aspa
+  registered: true
+  sort-priority: 16
+- !ruby/object:MIME::Type
   content-type: application/rpki-ccr
   encoding: base64
   xrefs:
@@ -7135,7 +7146,7 @@
   encoding: base64
   xrefs:
     person:
-    - Jones_Lu_Yunjie
+    - Dongwook_Kim
     - _3GPP
     template:
     - application/vnd.3gpp.5gnas
@@ -7210,7 +7221,7 @@
   encoding: base64
   xrefs:
     person:
-    - Xu_Chen
+    - Dongwook_Kim
     template:
     - application/vnd.3gpp.crs+xml
   registered: true
@@ -7220,7 +7231,7 @@
   encoding: base64
   xrefs:
     person:
-    - Peter_Leis
+    - Dongwook_Kim
     template:
     - application/vnd.3gpp.current-location-discovery+xml
   registered: true
@@ -7240,7 +7251,7 @@
   encoding: base64
   xrefs:
     person:
-    - Yang_Yong
+    - Dongwook_Kim
     - _3GPP
     template:
     - application/vnd.3gpp.gtpc
@@ -7261,7 +7272,7 @@
   encoding: base64
   xrefs:
     person:
-    - Jones_Lu_Yunjie
+    - Dongwook_Kim
     - _3GPP
     template:
     - application/vnd.3gpp.lpp
@@ -7606,7 +7617,7 @@
   encoding: base64
   xrefs:
     person:
-    - Yang_Yong
+    - Dongwook_Kim
     - _3GPP
     template:
     - application/vnd.3gpp.ngap
@@ -7681,7 +7692,7 @@
   encoding: base64
   xrefs:
     person:
-    - Yang_Yong
+    - Dongwook_Kim
     - _3GPP
     template:
     - application/vnd.3gpp.s1ap
@@ -7732,7 +7743,7 @@
   encoding: base64
   xrefs:
     person:
-    - Christian_Herrero-Veron
+    - Dongwook_Kim
     - _3GPP
     template:
     - application/vnd.3gpp.seal-info+xml
@@ -7753,7 +7764,7 @@
   encoding: base64
   xrefs:
     person:
-    - Christian_Herrero-Veron
+    - Dongwook_Kim
     - _3GPP
     template:
     - application/vnd.3gpp.seal-location-info+xml
@@ -7764,7 +7775,7 @@
   encoding: base64
   xrefs:
     person:
-    - Christian_Herrero-Veron
+    - Dongwook_Kim
     - _3GPP
     template:
     - application/vnd.3gpp.seal-mbms-usage-info+xml
@@ -7785,7 +7796,7 @@
   encoding: base64
   xrefs:
     person:
-    - Christian_Herrero-Veron
+    - Dongwook_Kim
     - _3GPP
     template:
     - application/vnd.3gpp.seal-network-QoS-management-info+xml
@@ -7826,7 +7837,7 @@
   encoding: base64
   xrefs:
     person:
-    - Christian_Herrero-Veron
+    - Dongwook_Kim
     - _3GPP
     template:
     - application/vnd.3gpp.seal-unicast-info+xml
@@ -7909,7 +7920,7 @@
   encoding: base64
   xrefs:
     person:
-    - Sang_Min_Park
+    - Dongwook_Kim
     template:
     - application/vnd.3gpp.v2x
   registered: true
@@ -7919,7 +7930,7 @@
   encoding: base64
   xrefs:
     person:
-    - Christian_Herrero-Veron
+    - Dongwook_Kim
     - _3GPP
     template:
     - application/vnd.3gpp.vae-info+xml
@@ -7930,7 +7941,7 @@
   encoding: base64
   xrefs:
     person:
-    - AC_Mahendran
+    - Dongwook_Kim
     template:
     - application/vnd.3gpp2.bcmcsinfo+xml
   registered: true
@@ -7940,7 +7951,7 @@
   encoding: base64
   xrefs:
     person:
-    - AC_Mahendran
+    - Dongwook_Kim
     template:
     - application/vnd.3gpp2.sms
   registered: true
@@ -7955,7 +7966,7 @@
   - tcap
   xrefs:
     person:
-    - AC_Mahendran
+    - Dongwook_Kim
     template:
     - application/vnd.3gpp2.tcap
   registered: true
